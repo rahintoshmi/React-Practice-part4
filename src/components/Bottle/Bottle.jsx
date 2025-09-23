@@ -7,7 +7,7 @@ const Bottle = ({bottle,handleAddToCart}) => {
             <img src={img} alt="" />
             <h3>{name}</h3>
             <h3>${price}</h3>
-            <h3>{stock}</h3>
+            <h3>{stock} remaining</h3>
             <button onClick={()=>handleAddToCart(bottle)}>Buy now</button>
             
         </div>
